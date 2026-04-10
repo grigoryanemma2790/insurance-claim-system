@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InsuranceClaimManagementSystem.Application/InsuranceClaimManagementSystem.Application.csproj" />
+  <Project Path="InsuranceClaimManagementSystem.Domain/InsuranceClaimManagementSystem.Domain.csproj" />
+  <Project Path="InsuranceClaimManagementSystem.Infrastructure/InsuranceClaimManagementSystem.Infrastructure.csproj" />
+  <Project Path="InsuranceClaimManagementSystem/InsuranceClaimManagementSystem.API.csproj" />
+</Solution>

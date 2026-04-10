@@ -1,0 +1,42 @@
+# =========================
+# .NET
+# =========================
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# =========================
+# React / Node
+# =========================
+node_modules/
+client/node_modules/
+dist/
+client/dist/
+.vite/
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# Env
+# =========================
+client/.env
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
